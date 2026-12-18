@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kridha24/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Kridha24/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Kridha24/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kridha24/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/Kridha24/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Kridha24/Leetcode/tree/master/3525-find-x-value-of-array-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Kridha24/Leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kridha24/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Kridha24/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Kridha24/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kridha24/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/Kridha24/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Kridha24/Leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/Kridha24/Leetcode/tree/master/3665-twisted-mirror-path-count) |
@@ -579,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/Kridha24/Leetcode/tree/master/1872-stone-game-viii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Kridha24/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Kridha24/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kridha24/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/Kridha24/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Kridha24/Leetcode/tree/master/3904-smallest-stable-index-ii) |
 ## Number Theory
@@ -734,4 +737,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kridha24/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kridha24/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
